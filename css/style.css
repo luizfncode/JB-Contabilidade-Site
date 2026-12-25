@@ -62,3 +62,23 @@ footer{padding-block:96px 40px}footer [data-site=name]{font:500 38px 'Cormorant 
 @media(max-width:560px){h1{font-size:48px}h2{font-size:38px}#services article{min-height:0}.logo span{display:none}header .btn{padding:8px 10px;font-size:11px}}
 #seguranca .lines>div{grid-template-columns:1fr;gap:8px;padding:32px 0}.lines h3,.stats h3{overflow-wrap:normal}.stats h3{font-size:clamp(36px,4.4vw,64px);white-space:nowrap}@media(max-width:900px){.stats .cols{grid-template-columns:1fr 1fr}}
 .logo img{width:auto;height:54px}footer img{max-width:100%;height:auto}@media(max-width:560px){.logo img{height:36px}}
+/* Abertura animada */
+#intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:radial-gradient(circle,#231b0f,#080807 60%);animation:sai .8s 2.2s cubic-bezier(.7,0,.2,1) forwards;cursor:pointer}
+#intro img{width:min(520px,80vw);height:auto;animation:revela 1.3s .2s both}#intro i{width:min(360px,60vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);animation:linha 1.2s .8s both}
+@keyframes revela{from{opacity:0;clip-path:inset(0 100% 0 0);transform:scale(.94)}to{opacity:1;clip-path:inset(0);transform:none}}
+@keyframes linha{from{transform:scaleX(0)}}
+@keyframes sai{to{transform:translateY(-100%);visibility:hidden}}
+/* Botão de mensagem */
+@media(prefers-reduced-motion:reduce){#intro{display:none}}
+/* Cabeçalho sobre o hero */
+header{position:fixed;left:0;right:0;width:100%;background:linear-gradient(#080807cc,#08080700);border-color:transparent;backdrop-filter:none;transition:background-color .3s,border-color .3s}
+header.solido,header:has(#burger[aria-expanded=true]){background:#080807f2;border-color:var(--line);backdrop-filter:blur(10px)}
+.hero{min-height:100vh}
+@media(max-width:900px){.hero{min-height:0}}
+/* Caixa de mensagem */
+#zap{position:fixed;z-index:20;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));width:62px;height:62px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid var(--gold2);background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 8px 24px #000a;animation:pulso 2.6s 3s infinite}
+#zap svg{width:30px;height:30px;margin:0;stroke:var(--black);stroke-width:1.8;stroke-linecap:round}
+@keyframes pulso{0%{box-shadow:0 0 0 0 #c6a15b99}70%,100%{box-shadow:0 0 0 16px #c6a15b00}}
+#chat{position:fixed;z-index:20;right:22px;bottom:calc(96px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100vw - 32px));max-height:calc(100dvh - 120px);overflow:auto;background:var(--card);border:1px solid var(--gold3);border-radius:10px;box-shadow:0 20px 60px #000c;font-size:14px}
+.chat-h{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:var(--black);border-bottom:1px solid var(--line)}.chat-h b{display:block;font:500 20px 'Cormorant Garamond',serif;color:var(--gold2)}.chat-h small{letter-spacing:0;color:var(--muted)}.chat-h small:before{display:none}.chat-h button{border:0}
+#chat>p{margin:16px 18px 0;padding:10px 14px;background:var(--bg2);border-radius:8px}#chat form{padding:14px 18px 18px;gap:10px}#chat input,#chat textarea{margin:0;padding:11px;resize:none}
