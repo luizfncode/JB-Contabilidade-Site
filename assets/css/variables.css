@@ -1,0 +1,14 @@
+/* Variáveis globais: cores, linhas e sombras */
+:root{
+  --bg:#0b0a08;
+  --bg-2:#141210;
+  --panel:#17150f;
+  --gold:#c9a24b;
+  --gold-bright:#e8c877;
+  --gold-dim:#8a6f33;
+  --cream:#ece6d6;
+  --cream-dim:#b7af9a;
+  --line:rgba(201,162,75,.28);
+  --shadow:0 10px 40px rgba(0,0,0,.5);
+  color-scheme:dark;
+}

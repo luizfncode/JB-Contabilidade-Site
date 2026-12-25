@@ -1,0 +1,39 @@
+/* Adaptações para telas menores e acessibilidade */
+@media (max-width:960px){
+  nav .links,.cta-btn{display:none}
+  .menu-toggle{display:block}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .hero-stats div:nth-child(2){border-right:0}
+  .hero-stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:700px){
+  .wrap{padding:0 22px}
+  section{padding:72px 0}
+  .g2,.g3{grid-template-columns:1fr}
+  .card{padding:32px 26px}
+  .hero{padding:100px 0 70px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ticker-track{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+}
+@media(max-width:800px){.sim,.res,.gloss{grid-template-columns:1fr}}
+@media(max-width:800px){.gallery{grid-template-columns:1fr}}
+
+/* Com o botão da Área do Cliente, os links viram menu um pouco antes */
+@media (max-width:1180px){
+  nav .links{display:none}
+  .menu-toggle{display:block}
+}
+@media (max-width:960px){.nav-actions{margin-left:auto}}
+@media (max-width:520px){
+  nav.wrap{gap:10px;padding:0 14px}
+  nav .brand{font-size:1.05rem;gap:8px}
+  .client-btn{padding:9px 10px;font-size:.78rem}
+}
+@media (max-width:359px){nav .brand{font-size:0;gap:0}}
+nav.wrap{max-width:1240px}
+nav .links a{white-space:nowrap}
+@media (max-width:1300px){nav .links{gap:18px}}

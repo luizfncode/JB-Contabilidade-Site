@@ -1,0 +1,13 @@
+/* Reset e elementos HTML */
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(90px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:inherit;margin:0;padding:0}
+body{background:var(--bg);color:var(--cream);font-family:'Jost',sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:50;background:var(--bg)}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--cream);letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:560px}
+th,td{padding:16px 20px;border-bottom:1px solid var(--line);text-align:left;color:var(--cream-dim);vertical-align:top}
+th{color:var(--gold-bright);font-weight:500;background:var(--panel)}
+td:first-child{color:var(--cream);font-weight:500}

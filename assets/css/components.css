@@ -1,0 +1,64 @@
+/* Componentes reutilizáveis */
+
+/* Marca e botões */
+.brand{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold-bright);letter-spacing:.04em;white-space:nowrap}
+.brand .mark{width:34px;height:34px;border:1.5px solid var(--gold);border-radius:3px;overflow:hidden;flex:none}
+.brand .mark img{width:100%;height:100%;object-fit:cover}
+.cta-btn{border:1px solid var(--gold);color:var(--gold-bright)!important;padding:10px 22px;border-radius:2px;font-size:.88rem;white-space:nowrap;transition:background .25s,color .25s}
+.cta-btn:hover{background:var(--gold);color:var(--bg)!important}
+.actions{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-block;background:linear-gradient(135deg,var(--gold-bright),var(--gold-dim));color:#15110a!important;padding:15px 34px;font-size:.95rem;font-weight:500;border-radius:2px;transition:transform .2s,box-shadow .2s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,162,75,.25)}
+.btn-ghost{display:inline-block;border:1px solid var(--line);color:var(--cream)!important;padding:15px 34px;font-size:.95rem;border-radius:2px;transition:border-color .2s}
+.btn-ghost:hover{border-color:var(--gold)}
+.btn-ghost.block{display:block;text-align:center;margin-bottom:12px}
+
+/* Cards, destaques e textos auxiliares */
+.card{background:var(--panel);padding:40px 34px;position:relative;transition:background .25s}
+.card:hover{background:#1c1912}
+.card .ic{color:var(--gold-bright);font-size:1.4rem;margin-bottom:16px;display:block}
+.card h3{font-size:1.3rem;margin-bottom:10px}
+.card p{color:var(--cream-dim);font-size:.94rem}
+.card ul{list-style:none;margin-top:14px}
+.card li{color:var(--cream-dim);font-size:.92rem;padding:6px 0 6px 20px;position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:14px;width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+.card li b{color:var(--cream);font-weight:500}
+.card.bar::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold-dim),var(--gold-bright))}
+.center{text-align:center}
+.example{margin-top:20px;padding:18px 22px;border-left:2px solid var(--gold);background:rgba(201,162,75,.06);font-size:.9rem;color:var(--cream)}
+.example strong{color:var(--gold-bright);font-weight:500}
+.note{color:var(--cream-dim);font-size:.9rem;margin-top:24px;text-align:center}
+.card .n{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;color:var(--gold-bright);font-family:'Cormorant Garamond',serif;font-size:1.25rem;margin-bottom:16px}
+.detail{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+.detail li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--cream-dim);font-size:.93rem}
+
+/* Modais */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;z-index:70;padding:20px}
+.modal-overlay[hidden]{display:none!important}
+.modal-box{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:34px;width:100%;max-width:360px}
+.modal-box h3{font-size:1.4rem;margin-bottom:16px}
+.modal-box input{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--cream);padding:11px;margin-bottom:12px;border-radius:3px;font-family:inherit}
+.login-error{color:#d87d6a;font-size:.84rem;margin-bottom:10px}
+.modal-close{width:100%;background:none;border:1px solid var(--line);color:var(--cream-dim);padding:10px;margin-top:10px;border-radius:3px;cursor:pointer;font-family:inherit}
+.modal-box .modal-intro{color:var(--cream-dim);font-size:0.9rem;margin-bottom:18px}
+.modal-box .login-submit{width:100%;border:none;cursor:pointer}
+
+/* Animação de entrada */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+html:not(.js) .rv{opacity:1;transform:none}
+
+/* Acesso à Área do Cliente e aviso das calculadoras */
+.nav-actions{display:flex;align-items:center;gap:10px}
+.client-btn{background:var(--gold-bright);color:#15110a;padding:11px 20px;border-radius:2px;font-size:.88rem;font-weight:500;white-space:nowrap}
+.client-btn:hover{background:#f4da9a}
+.rule-notice{max-width:760px;margin:-32px auto 36px;padding:12px 18px;border:1px solid var(--line);border-radius:3px;color:var(--gold-bright);font-size:.9rem;text-align:center}
+
+.sim[hidden]{display:none}
+/* Páginas de contato e privacidade */
+.page{max-width:680px;margin:0 auto;padding:40px 22px 80px}
+.page h1{margin:28px 0 16px}.page h2{font-size:1.4rem;margin:28px 0 8px}
+.page label{display:block;margin:16px 0 6px}
+.page input,.page textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--cream);padding:12px;border-radius:3px;font:inherit}
+.page button{border:0;cursor:pointer;margin-top:20px;font-family:inherit}
+.page .rule-notice{margin:16px 0}
