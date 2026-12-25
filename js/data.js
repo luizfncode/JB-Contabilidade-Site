@@ -1,7 +1,7 @@
 /* Todo o conteúdo editável do site. enabled:false esconde o item. */
 const art = n => `assets/illustrations/${n}.svg`;
 window.DATA = {
-  site: { name:'JB CONTABILIDADE', slogan:'Seu parceiro em todas as conquistas.', appUrl:'' /* endereço da Área do Cliente */ },
+  site: { name:'JB CONTABILIDADE', slogan:'Seu parceiro em todas as conquistas.' },
   contact: { phone:'(61) 98260-5712', whatsapp:'5561982605712', email:'tatuarthur29031999@gmail.com', address:'', city:'', state:'', formEndpoint:'' },
   newsletter: { endpoint:'' },
   nav: [['inicio','Início'],['sobre','Sobre'],['servicos','Serviços'],['trabalhos','Trabalhos'],['blog','Blog'],['contato','Contato']],

@@ -19,7 +19,6 @@ fill('#posts',on(D.posts).map(p=>`<article><img loading="lazy" src="${p.image}" 
 const T=on(D.testimonials);let k=0;
 const quote=()=>{if(!T.length)return;const t=T[k=(k+T.length)%T.length];fill('#quote',`<p>“${t.text}”</p><b>${t.name}</b><br>${t.role}`)};
 $('#prev').onclick=()=>{k--;quote()};$('#next').onclick=()=>{k++;quote()};quote();
-const app=$('#app');app.href=D.site.appUrl||wa('Quero acessar a Área do Cliente');if(!D.site.appUrl){app.target='_blank';app.rel='noopener'}
 document.querySelectorAll('[data-site]').forEach(e=>e.textContent=D.site[e.dataset.site]);
 fill('#info',[C.phone&&`<a href="${wa('Olá!')}" ${ext}>${C.phone}</a>`,C.email&&`<a href="mailto:${C.email}">${C.email}</a>`,[C.address,C.city,C.state].filter(Boolean).join(', ')].filter(Boolean).map(x=>`<p>${x}</p>`).join(''));
 fill('#social',D.social.filter(s=>s[1]).map(([n,u])=>`<a href="${u}" ${ext}>${n}</a>`).join(''));
