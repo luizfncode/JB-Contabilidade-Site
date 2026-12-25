@@ -1,14 +1,14 @@
 /* Todo o conteúdo editável do site. enabled:false esconde o item. */
 const art = n => `assets/illustrations/${n}.svg`;
 window.DATA = {
-  site: { name:'JB CONTABILIDADE', slogan:'Seu parceiro em todas as conquistas.' },
+  site: { name:'JF CONTABILIDADE', slogan:'Seu parceiro em todas as conquistas.' },
   contact: { phone:'(61) 98260-5712', whatsapp:'5561982605712', email:'tatuarthur29031999@gmail.com', address:'', city:'', state:'', formEndpoint:'' },
   newsletter: { endpoint:'' },
   nav: [['inicio','Início'],['sobre','Sobre'],['servicos','Serviços'],['trabalhos','Trabalhos'],['blog','Blog'],['contato','Contato']],
   // Para foto real, preencha src. position controla o enquadramento.
   images: {
-    hero:{src:'',placeholder:art('hero-office'),alt:'Ambiente corporativo da JB Contabilidade',position:'right center'},
-    about:{src:'',placeholder:art('about-office'),alt:'Mesa de trabalho da JB Contabilidade',position:'center'}
+    hero:{src:'',placeholder:art('hero-office'),alt:'Ambiente corporativo da JF Contabilidade',position:'right center'},
+    about:{src:'',placeholder:art('about-office'),alt:'Mesa de trabalho da JF Contabilidade',position:'center'}
   },
   services: [
     {icon:'chart',title:'Consultoria Tributária',text:'Planejamento inteligente para pagar menos e crescer mais.'},

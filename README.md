@@ -1,4 +1,4 @@
-# JB Contabilidade
+# JF Contabilidade
 
 Abrir: `python3 -m http.server` e acessar http://localhost:8000 (sem build nem dependências).
 
